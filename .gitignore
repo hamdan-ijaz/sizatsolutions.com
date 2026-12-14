@@ -1,0 +1,12 @@
+# WordPress config (DB credentials + auth salts, environment-specific)
+wp-config.php
+
+# Debug/error logs
+wp-content/debug.log
+error_log
+
+# Duplicator backup archives (full site + database dumps - never commit)
+wp-content/backups-dup-lite/
+
+# WP-CLI binary (third-party tool, not site source)
+wp-cli.phar
